@@ -1,0 +1,19 @@
+"First Push of Pride
+
+My first Git commit sparks a rush I can’t deny,
+A tiny step in code, but it lifts me sky-high."
+
+(obviously created with the help of ChatGPT =)
+
+
+
+I'm Kevin Costarelli, 32 years old and living actually in Basel.
+I studied Civil Engineering, earning my Bachelor at SUPSI and my Master at EPFL (so I have a just basic background in programming with Mathcad).
+I started coding last year with a huge help of ChatGPT and Claude, for personal projects.
+
+I became increasingly passionate about AI and the possibilities it unlocks. Eventually, I realized I wanted to specialize and truly understand this fascinating field. I even spoke with my boss, convinced that I might quit my job as a civil engineer to study AI and find ways to use it to support our profession.
+In the end, my boss offered me something unexpected: he placed me in an AI-focused team within the company. Now I can build a bridge between AI and civil engineering, with full access to the office’s resources and support.
+
+So until now I have just basic basic knowledge in data analytics, data science and coding.
+
+
