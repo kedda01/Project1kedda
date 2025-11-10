@@ -17,3 +17,14 @@ In the end, my boss offered me something unexpected: he placed me in an AI-focus
 So until now I have just basic basic knowledge in data analytics, data science and coding.
 
 
+
+------  PART 2  -------
+
+Igniting the Data Journey
+
+Thrilled to dive into EPFL’s bright machine-learning light,
+Where data sparks ideas that rise and take flight,
+I start this course eager, my future burning bright.
+
+
+From this program, I expected to gain a solid technical foundation in Python and Machine Learning. This would help me better understand both the potential and the limitations of ML, and support me in creating new tools or even new business opportunities in the civil engineering field.
